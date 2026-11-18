@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the software repository and exact commit; no research DOI is claimed."
+title: "clinical-ai-research-council"
+type: software
+authors:
+  - family-names: Alaqab
+    given-names: Ahmed
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/ahmedalaqab33-source/clinical-ai-research-council"

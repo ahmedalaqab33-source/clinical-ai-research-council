@@ -1,0 +1,84 @@
+{
+  "project": "clinical-ai-research-council",
+  "self_policy": "RELEASE_MANIFEST.json explicitly permitted and excluded from its own hashes",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "git_blob": "fa1385d99a319b43c06f5309d1aae9fdd3adea46"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 98,
+      "sha256": "6d93c75fe94d6f3b27eafd5be4a52b4539e8256d0f0c382ede768d519a333e0c",
+      "git_blob": "be4144fc2fd701ee99084a3c0ba135564fc244e8"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 331,
+      "sha256": "602e39a77a712a1624f4a37a1f7ba368666a6be0ba9bbd2e22d4a04c6dfe6d46",
+      "git_blob": "84b1905c7adb37a98491b4c07792c9c4c1cdb35e"
+    },
+    {
+      "path": "council_v5.py",
+      "bytes": 7716,
+      "sha256": "dadd91903b2efe5d340dd91b6e08695bce955700b937c41b48c8a18945949709",
+      "git_blob": "acd02c9eacbe8023460b3a8dc1c6b94f6b259d5b"
+    },
+    {
+      "path": "DATA_AVAILABILITY.md",
+      "bytes": 718,
+      "sha256": "27304778c8607892294944f15687b6855904ff2255970093e817e33c963cdf6c",
+      "git_blob": "3bd577d3d8873299be009b7bc09e3aba748b2540"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 633,
+      "sha256": "160e8a31834110ae40833bec093378771e4788f65f9ed4eddffddf5dea4432ce",
+      "git_blob": "9b0d49a761084c28e63d451bd9888a7e40f418f9"
+    },
+    {
+      "path": "examples/invented_review.json",
+      "bytes": 269,
+      "sha256": "3d3ed7446ad8144139e519ba4935d6270a7a796b6c7b2e16f053425cf986ca08",
+      "git_blob": "3d0042f94cd14a9dc3aae0fa965fda48df5e5113"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1069,
+      "sha256": "45b142350a72daabdf5f8129bafc6ca2ac31d0ef515bcb77afec31a340eed665",
+      "git_blob": "0fe692c22972802891b34defffd352c2e7f16473"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2893,
+      "sha256": "75122f1d919591c1b6b8c6b30ef880099dbe0d39f0f7e3d22980428607e1c209",
+      "git_blob": "abded43120dcf0083e6f6bce535da63d98dfc0b9"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 18,
+      "sha256": "e97522b76bb680eaa968da9d909186960fd88e1dc336a12445e939548255913a",
+      "git_blob": "c97de8f1957d292b66eafbd052321936a7ec42e9"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 838,
+      "sha256": "8704982132d24f928246749fb13ba062298d98d2afa150bbaafa21259817b7ec",
+      "git_blob": "2e30c2a974bbd390cbdc22a151e5dcc2aa2c7dec"
+    },
+    {
+      "path": "statement_registry.py",
+      "bytes": 7798,
+      "sha256": "e0613110499d5e81bb0db8e916020c8aca01464776b34220ff863aeaaca49cdb",
+      "git_blob": "5eb87ddf886c7e0f91bbf87c6c26d99f12501e5c"
+    },
+    {
+      "path": "tests/test_release_boundaries.py",
+      "bytes": 1637,
+      "sha256": "5583d0fba4c75a8266252e6dc1d4c1a18371a07402da994cbc3460889c696ce3",
+      "git_blob": "458312f18a204f8cf4f87faa6275687c912b5342"
+    }
+  ]
+}

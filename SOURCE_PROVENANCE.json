@@ -1,0 +1,17 @@
+{
+  "schema": "source-provenance/1",
+  "files": [
+    {
+      "path": "council_v5.py",
+      "original_sha256": "735bf31a559dbe92f7c6c4ee24ecd952e609ce2ea6900c95df4eac1661a67813",
+      "release_sha256": "dadd91903b2efe5d340dd91b6e08695bce955700b937c41b48c8a18945949709",
+      "changes": "Added required exclusive external report output; deterministic graph and nine embedded tests unchanged"
+    },
+    {
+      "path": "statement_registry.py",
+      "original_sha256": "9d864dbd5bfd13714d9d86f19c1c4d0ba83a486b7363d7f106c1d5091f3be525",
+      "release_sha256": "e0613110499d5e81bb0db8e916020c8aca01464776b34220ff863aeaaca49cdb",
+      "changes": "Replaced fixed private V9 path with bounded explicit JSON input and exclusive external output; extraction and eight embedded checks retained; removed obsolete count comparison"
+    }
+  ]
+}
