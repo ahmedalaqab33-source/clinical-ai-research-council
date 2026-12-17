@@ -47,3 +47,26 @@ are recorded in SOURCE_PROVENANCE.json. The original files remain unchanged.
 
 MIT license. Author/contact: Ahmed Alaqab through GitHub Issues. Cite the exact repository
 commit with CITATION.cff. No DOI, clinical endorsement or peer-reviewed publication is claimed.
+
+## Interpret the workflow state
+
+A HOLD is an expected result when evidence is missing. Inspect the state trace to locate the unmet prerequisite. A FAIL calls for inspection of the contradicted invariant before another run. For the statement registry, compare hashes to trace extracted text back to the input. Matching text does not supply an independent reviewer or evidence of truth.
+
+### Verify the downloaded files
+
+In a fresh checkout, run this optional Python 3.9+ check from the repository root using the standard library. It compares listed files byte for byte, including line endings. It cannot authenticate the manifest itself or detect extra files. Compare the commit with the intended revision independently.
+
+~~~python
+from pathlib import Path
+import hashlib, json
+
+files = json.loads(Path("RELEASE_MANIFEST.json").read_text(encoding="utf-8"))["files"]
+for item in files:
+    path = Path(item["path"])
+    if path.is_absolute() or ".." in path.parts or not path.is_file():
+        raise SystemExit(f"Check path: {path}")
+    data = path.read_bytes()
+    if len(data) != item["bytes"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
+        raise SystemExit(f"Content differs: {path}")
+print(f"Matched {len(files)} listed files")
+~~~

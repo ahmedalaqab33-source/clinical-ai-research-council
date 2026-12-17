@@ -52,9 +52,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 2893,
-      "sha256": "75122f1d919591c1b6b8c6b30ef880099dbe0d39f0f7e3d22980428607e1c209",
-      "git_blob": "abded43120dcf0083e6f6bce535da63d98dfc0b9"
+      "bytes": 4147,
+      "sha256": "ebd6cb5f4cecc6f0a65e5b9d26a106a91a7abce56953d41e9d4b797b12203dde",
+      "git_blob": "98e6462ca03d083e466268dbb693fe4db95f78f9"
     },
     {
       "path": "requirements.txt",
